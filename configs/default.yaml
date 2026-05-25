@@ -1,0 +1,12 @@
+seed: 42
+output_dir: outputs
+train:
+  epochs: 30
+  learning_rate: 0.01
+  batch_size: 32
+  hidden_dim: 32
+  weight_decay: 0.0
+  dropout: 0.0
+data:
+  synthetic_samples: 500
+  validation_split: 0.2
